@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Lantern Kart — 奶蛙成都夜赛</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox=%270 0 100 100%27%3E%3Ccircle cx=%2750%27 cy=%2755%27 r=%2742%27 fill=%27%23f2622e%27/%3E%3Crect x=%2732%27 y=%276%27 width=%2736%27 height=%2712%27 fill=%27%238a5a16%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="gl"></canvas>
+
+  <div id="hud" class="hidden">
+    <div id="hud-top-left">
+      <div id="hud-lap">第 1 / 3 圈</div>
+      <div id="hud-time">0:00.0</div>
+      <div id="hud-best"></div>
+    </div>
+    <div id="hud-top-right">
+      <div id="hud-pos">第 4 名</div>
+      <div id="hud-gap"></div>
+    </div>
+    <canvas id="minimap" width="150" height="118"></canvas>
+    <div id="hud-speed"><span id="speed-num">0</span><small>km/h</small></div>
+    <div id="boost-bar-wrap" class="hidden"><div id="boost-bar"></div><span>灯笼喷火!</span></div>
+    <div id="center-msg"></div>
+    <div id="countdown" class="hidden"></div>
+  </div>
+
+  <div id="touch" class="hidden">
+    <div class="touch-left">
+      <button id="btn-left" aria-label="左转">&#9664;</button>
+      <button id="btn-right" aria-label="右转">&#9654;</button>
+    </div>
+    <div class="touch-right">
+      <button id="btn-brake" aria-label="刹车">刹</button>
+      <button id="btn-gas" aria-label="油门">油</button>
+    </div>
+  </div>
+
+  <div id="menu">
+    <div id="menu-card">
+      <div id="menu-kicker">CHENGDU NIGHT GRAND PRIX</div>
+      <h1>Lantern Kart</h1>
+      <div id="menu-sub">奶蛙成都夜赛 · 3 圈 · 6 台车</div>
+      <p id="menu-desc">穿过春熙路的霓虹和灯笼串，吃灯笼喷火加速，<br>在 IFS 爬墙熊猫脚下冲过终点，拿下第一名!</p>
+      <button id="btn-start">开始比赛</button>
+      <div id="menu-keys">键盘:方向键 / WASD 驾驶 · R 回到赛道<br>手机:按住屏幕按钮转向和加油</div>
+    </div>
+  </div>
+
+  <div id="finish" class="hidden">
+    <div id="finish-card">
+      <div id="finish-kicker">FINISH</div>
+      <h2 id="finish-title">完赛!</h2>
+      <div id="finish-time"></div>
+      <table id="finish-table"></table>
+      <button id="btn-again">再来一局</button>
+    </div>
+  </div>
+</div>
+<script src="vendor/three.min.js"></script>
+<script src="js/textures.js"></script>
+<script src="js/track.js"></script>
+<script src="js/scenery.js"></script>
+<script src="js/kart.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
