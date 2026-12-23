@@ -1,8 +1,8 @@
 # Lantern Kart — 奶蛙成都夜赛
 
-![competition](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)
-![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/Teek666/lantern-kart/rank.svg)
-![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/Teek666/lantern-kart/reward.svg)
+[![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/Teek666/lantern-kart/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/Teek666/lantern-kart/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
 
 Competition page: https://make.fun/bounty/best-kart-racer-game-20261222-1600
 
